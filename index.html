@@ -950,7 +950,7 @@
         <div class="body">
           <span class="tag" data-key="taller.etiqueta">Taller de verano · cupos limitados</span>
           <h3 data-key="taller.nombre">Kungfu-Dance</h3>
-          <p data-key="taller.descripcion">Qigong de la Grulla: conectar con el movimiento del corazón, equilibrando la energía yang del verano con calma interna. Se combina con improvisación en danza contemporánea, tomando principios del kung fu interno y adaptando la forma aprendida con libertad al propio cuerpo, sin perder su esencia.</p>
+          <p data-key="taller.descripcion" data-multiline>Qigong de la Grulla: conectar con el movimiento del corazón, equilibrando la energía yang del verano con calma interna. Se combina con improvisación en danza contemporánea, tomando principios del kung fu interno y adaptando la forma aprendida con libertad al propio cuerpo, sin perder su esencia.</p>
           <div class="svc-meta" style="margin-top:6px">
             <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.1-7-11a7 7 0 0 1 14 0c0 4.9-7 11-7 11z"/><circle cx="12" cy="10" r="2.4"/></svg> <span data-key="taller.ubicacion">Santiago de Chile</span></div>
           </div>
@@ -1303,7 +1303,7 @@ window.WUJI = { waNumber: "56991255052" };
 
 (function(){
   var SHEET_ID = "1ye4ppTFsCcSsWP9gcIVcS6shv6_mQVvxqah1wrPbv9o";
-  var CSV_URL = "https://docs.google.com/spreadsheets/d/" + SHEET_ID + "/gviz/tq?tqx=out:csv&sheet=Contenido";
+  var CSV_URL = "https://docs.google.com/spreadsheets/d/" + SHEET_ID + "/gviz/tq?tqx=out:csv&headers=0&sheet=Contenido";
 
   fetch(CSV_URL, {cache:"no-store"})
     .then(function(r){ if(!r.ok) throw new Error("no se pudo leer la planilla"); return r.text(); })
@@ -1399,7 +1399,7 @@ window.WUJI = { waNumber: "56991255052" };
 
 (function(){
   var SHEET_ID = "1ye4ppTFsCcSsWP9gcIVcS6shv6_mQVvxqah1wrPbv9o";
-  var MATERIAL_URL = "https://docs.google.com/spreadsheets/d/" + SHEET_ID + "/gviz/tq?tqx=out:csv&sheet=Material";
+  var MATERIAL_URL = "https://docs.google.com/spreadsheets/d/" + SHEET_ID + "/gviz/tq?tqx=out:csv&headers=0&sheet=Material";
   var STORAGE_KEY = "wuji_material_clave";
   var CONFIG_LABELS = {
     "Clave de acceso": "clave",
